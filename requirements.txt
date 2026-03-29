@@ -1,0 +1,31 @@
+# ==============================================================================
+# FILE: requirements.txt
+# MÔ TẢ: Danh sách các thư viện Python cần cài đặt
+# CÁCH CÀI: pip install -r requirements.txt
+# ==============================================================================
+
+# Framework web chính
+Flask==3.0.0
+
+# ORM để làm việc với database
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.23
+
+# Xác thực và quản lý đăng nhập
+Flask-Login==0.6.3
+
+# Xử lý form và bảo mật CSRF
+Flask-WTF==1.2.1
+WTForms==3.1.1
+
+# Kết nối MySQL
+PyMySQL==1.1.0
+
+# Mã hóa mật khẩu
+Werkzeug==3.0.1
+
+# Email validation (tùy chọn)
+email-validator==2.1.0
+
+# Cryptography cho bảo mật (dependency)
+cryptography==41.0.7

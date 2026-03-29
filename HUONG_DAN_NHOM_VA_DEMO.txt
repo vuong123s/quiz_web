@@ -1,0 +1,327 @@
+# ================================================================================
+# HƯỚNG DẪN CHIA CÔNG VIỆC NHÓM VÀ KỊCH BẢN DEMO
+# ================================================================================
+
+
+# ================================================================================
+# PHẦN 1: CHIA CÔNG VIỆC THEO SỐ THÀNH VIÊN
+# ================================================================================
+
+================================================================================
+                    NHÓM 3 NGƯỜI
+================================================================================
+
+THÀNH VIÊN 1 - Backend Developer
+├── Phân tích và thiết kế
+│   ├── Thiết kế database (ERD, quan hệ bảng)
+│   ├── Thiết kế OOP classes
+│   └── Viết SQL script tạo bảng
+│
+├── Xây dựng Backend
+│   ├── config.py
+│   ├── models.py
+│   ├── auth_routes.py
+│   ├── routes.py (phần user)
+│   └── utils.py
+│
+└── Báo cáo
+    ├── Chương 2: Phân tích thiết kế (phần database, OOP)
+    └── Chương 3: Xây dựng chương trình (phần backend)
+
+THÀNH VIÊN 2 - Frontend Developer
+├── Xây dựng Frontend
+│   ├── base.html
+│   ├── index.html
+│   ├── login.html, register.html
+│   ├── exams.html, exam_detail.html
+│   ├── take_exam.html (quan trọng!)
+│   ├── result.html, history.html
+│   └── style.css, main.js
+│
+└── Báo cáo
+    ├── Chương 2: Thiết kế giao diện
+    ├── Chương 4: Kết quả (chụp hình giao diện)
+    └── Định dạng Word, làm đẹp báo cáo
+
+THÀNH VIÊN 3 - Admin & Testing
+├── Xây dựng Admin
+│   ├── admin_routes.py
+│   ├── Tất cả templates admin/
+│   └── forms.py
+│
+├── Testing & Deployment
+│   ├── seed.py (dữ liệu mẫu)
+│   ├── Test toàn bộ chức năng
+│   └── README.md (hướng dẫn cài đặt)
+│
+└── Báo cáo
+    ├── Chương 1: Giới thiệu đề tài
+    ├── Chương 5: Kết luận
+    └── Tổng hợp, hoàn thiện báo cáo
+
+================================================================================
+                    NHÓM 4 NGƯỜI
+================================================================================
+
+THÀNH VIÊN 1 - Database & Backend Core
+├── Thiết kế database
+├── models.py
+├── config.py
+├── seed.py
+└── Báo cáo: Chương 2 (phần database)
+
+THÀNH VIÊN 2 - Backend Routes
+├── auth_routes.py
+├── routes.py
+├── forms.py
+├── utils.py
+└── Báo cáo: Chương 3 (phần backend)
+
+THÀNH VIÊN 3 - Frontend User
+├── base.html
+├── Tất cả templates user (8 files)
+├── style.css
+├── main.js (countdown)
+└── Báo cáo: Chương 2 (thiết kế giao diện), Chương 4
+
+THÀNH VIÊN 4 - Admin & Documentation
+├── admin_routes.py
+├── Tất cả templates admin (10 files)
+├── README.md
+├── Test chức năng
+└── Báo cáo: Chương 1, Chương 5, tổng hợp
+
+================================================================================
+                    NHÓM 5 NGƯỜI
+================================================================================
+
+THÀNH VIÊN 1 - Database Designer
+├── Thiết kế ERD
+├── database.sql
+├── models.py
+├── seed.py
+└── Báo cáo: Chương 2.3 (Database)
+
+THÀNH VIÊN 2 - Backend Developer
+├── auth_routes.py
+├── routes.py
+├── utils.py
+└── Báo cáo: Chương 3.3-3.4
+
+THÀNH VIÊN 3 - Admin Developer
+├── admin_routes.py
+├── forms.py
+├── config.py
+└── Báo cáo: Chương 3.4 (Admin routes)
+
+THÀNH VIÊN 4 - Frontend Developer
+├── base.html
+├── Tất cả templates user
+├── style.css, main.js
+└── Báo cáo: Chương 2.5 (Giao diện), Chương 4
+
+THÀNH VIÊN 5 - Admin UI & Documentation
+├── Tất cả templates admin
+├── README.md
+├── Testing
+├── Demo
+└── Báo cáo: Chương 1, Chương 5, tổng hợp
+
+
+# ================================================================================
+# PHẦN 2: TIMELINE GỢI Ý (2 TUẦN)
+# ================================================================================
+
+TUẦN 1:
+├── Ngày 1-2: Phân tích, thiết kế database
+├── Ngày 3-4: Xây dựng models, backend cơ bản
+├── Ngày 5-6: Xây dựng routes, forms
+└── Ngày 7: Review code, fix bugs
+
+TUẦN 2:
+├── Ngày 8-9: Xây dựng frontend
+├── Ngày 10-11: Xây dựng admin, testing
+├── Ngày 12-13: Viết báo cáo
+└── Ngày 14: Hoàn thiện, chuẩn bị demo
+
+
+# ================================================================================
+# PHẦN 3: KỊCH BẢN DEMO TRÊN LỚP (3-5 PHÚT)
+# ================================================================================
+
+================================================================================
+                    KỊCH BẢN DEMO CHI TIẾT
+================================================================================
+
+[SLIDE MỞ ĐẦU - 30 giây]
+─────────────────────────
+"Kính chào thầy/cô và các bạn!
+Hôm nay nhóm em xin trình bày đề tài: Xây dựng Website Thi Trắc Nghiệm 
+Trực Tuyến bằng Python Flask và MySQL.
+
+Đây là project áp dụng:
+- Lập trình hướng đối tượng (OOP)
+- Web framework Flask
+- Database MySQL
+- Giao diện Bootstrap 5"
+
+
+[DEMO CHỨC NĂNG USER - 2 phút]
+──────────────────────────────
+
+1. Mở trang chủ (15 giây)
+   "Đây là trang chủ, hiển thị các đề thi nổi bật và thống kê hệ thống"
+
+2. Đăng ký tài khoản mới (15 giây)
+   "User có thể đăng ký tài khoản với username, email, họ tên và mật khẩu.
+   Mật khẩu được mã hóa bằng Werkzeug trước khi lưu vào database."
+
+3. Đăng nhập (15 giây)
+   "Sau khi đăng ký, user đăng nhập với tài khoản vừa tạo.
+   Hệ thống sử dụng Flask-Login để quản lý session."
+
+4. Chọn đề thi (15 giây)
+   "User xem danh sách đề thi, có thể lọc theo môn học.
+   Nhấn vào đề để xem chi tiết: số câu, thời gian, quy tắc."
+
+5. Làm bài thi (30 giây)
+   "Khi bắt đầu, hệ thống tạo record Result và bắt đầu tính giờ.
+   Đồng hồ đếm ngược bằng JavaScript.
+   User chọn đáp án cho từng câu.
+   Khi hết giờ hoặc nhấn Nộp bài, bài sẽ được chấm tự động."
+
+6. Xem kết quả (15 giây)
+   "Kết quả hiển thị điểm số, số câu đúng/sai.
+   User có thể xem chi tiết từng câu: đáp án đã chọn và đáp án đúng."
+
+
+[DEMO CHỨC NĂNG ADMIN - 1 phút]
+───────────────────────────────
+
+1. Đăng nhập Admin (10 giây)
+   "Admin đăng nhập với tài khoản: admin / admin123"
+
+2. Dashboard (10 giây)
+   "Dashboard hiển thị thống kê: số user, môn học, đề thi, kết quả thi gần đây"
+
+3. Quản lý câu hỏi (20 giây)
+   "Admin có thể thêm/sửa/xóa câu hỏi.
+   Mỗi câu hỏi có 4 đáp án A, B, C, D và chọn đáp án đúng."
+
+4. Xem kết quả (10 giây)
+   "Admin xem được tất cả kết quả thi của sinh viên, lọc theo đề thi"
+
+5. Thống kê (10 giây)
+   "Trang thống kê hiển thị điểm trung bình, tỷ lệ đạt theo từng môn học"
+
+
+[KẾT THÚC - 30 giây]
+────────────────────
+"Tóm lại, project đã hoàn thành các chức năng:
+- Đăng ký, đăng nhập với phân quyền User/Admin
+- Làm bài thi trắc nghiệm với đếm ngược thời gian
+- Chấm điểm tự động và lưu lịch sử
+- Dashboard quản trị cho admin
+
+Về mặt kỹ thuật:
+- Áp dụng 4 tính chất OOP
+- Database 6 bảng với quan hệ khóa ngoại
+- Sử dụng Flask Blueprints để tổ chức code
+
+Xin cảm ơn thầy/cô và các bạn đã lắng nghe!"
+
+
+# ================================================================================
+# PHẦN 4: CÂU HỎI THƯỜNG GẶP VÀ CÁCH TRẢ LỜI
+# ================================================================================
+
+================================================================================
+                CÂU HỎI VỀ OOP
+================================================================================
+
+Q: "Em giải thích về tính đóng gói (Encapsulation) trong project?"
+A: "Dạ thưa thầy/cô, tính đóng gói được thể hiện rõ nhất trong class User.
+   Thuộc tính password_hash không được truy cập trực tiếp.
+   Thay vào đó, em dùng phương thức set_password() để mã hóa mật khẩu
+   và check_password() để xác thực. Như vậy, logic xử lý mật khẩu
+   được đóng gói bên trong class."
+
+Q: "Kế thừa (Inheritance) được áp dụng như thế nào?"
+A: "Tất cả Models đều kế thừa từ db.Model của SQLAlchemy.
+   Class User còn kế thừa thêm từ UserMixin của Flask-Login.
+   Nhờ kế thừa, các class con có sẵn các phương thức như query, save..."
+
+Q: "Đa hình (Polymorphism) ở đâu trong code?"
+A: "Phương thức to_dict() được định nghĩa ở tất cả các class.
+   Mỗi class trả về dictionary khác nhau phù hợp với dữ liệu của mình.
+   Ví dụ: User.to_dict() trả về username, email...
+   còn Question.to_dict() trả về content, options..."
+
+================================================================================
+                CÂU HỎI VỀ DATABASE
+================================================================================
+
+Q: "Tại sao em chọn MySQL thay vì SQLite?"
+A: "SQLite phù hợp cho ứng dụng nhỏ, chạy local.
+   MySQL phù hợp cho ứng dụng web thực tế với nhiều user đồng thời.
+   Ngoài ra, MySQL hỗ trợ tốt hơn về quan hệ, khóa ngoại và bảo mật."
+
+Q: "Giải thích quan hệ giữa các bảng?"
+A: "- subjects 1-n exams: Một môn học có nhiều đề thi
+   - exams 1-n questions: Một đề thi có nhiều câu hỏi
+   - users 1-n results: Một user có nhiều kết quả thi
+   - results 1-n user_answers: Một kết quả có nhiều câu trả lời chi tiết"
+
+Q: "ON DELETE CASCADE nghĩa là gì?"
+A: "Khi xóa bản ghi cha, tự động xóa các bản ghi con liên quan.
+   Ví dụ: Xóa đề thi thì tất cả câu hỏi của đề đó cũng bị xóa."
+
+================================================================================
+                CÂU HỎI VỀ FLASK
+================================================================================
+
+Q: "Blueprint trong Flask là gì?"
+A: "Blueprint giúp chia nhỏ ứng dụng thành các module độc lập.
+   Em có 3 blueprint: auth_bp (xác thực), main_bp (user), admin_bp (admin).
+   Giúp code dễ quản lý và bảo trì hơn."
+
+Q: "Flask-Login hoạt động như thế nào?"
+A: "Flask-Login quản lý session người dùng.
+   Khi đăng nhập thành công, gọi login_user(user) để lưu session.
+   current_user cho phép truy cập thông tin user hiện tại ở bất kỳ đâu.
+   @login_required decorator yêu cầu đăng nhập mới truy cập được."
+
+Q: "WTForms có vai trò gì?"
+A: "WTForms giúp xử lý form an toàn.
+   - Tự động validate dữ liệu (email đúng định dạng, mật khẩu đủ dài...)
+   - Bảo vệ khỏi tấn công CSRF
+   - Tự động render HTML form"
+
+================================================================================
+                CÂU HỎI VỀ CHỨC NĂNG
+================================================================================
+
+Q: "Chấm điểm tự động như thế nào?"
+A: "Khi user nộp bài, hệ thống lặp qua từng câu hỏi:
+   - Lấy đáp án user chọn từ form
+   - So sánh với correct_answer trong database
+   - Đếm số câu đúng
+   - Tính điểm: (số câu đúng / tổng câu) × 10
+   - Lưu vào bảng results"
+
+Q: "Đồng hồ đếm ngược hoạt động như thế nào?"
+A: "Đồng hồ được implement bằng JavaScript.
+   - Lấy thời gian còn lại từ server (remaining_seconds)
+   - Dùng setInterval giảm mỗi giây
+   - Khi về 0, tự động submit form nộp bài
+   - Có cảnh báo khi còn ít thời gian (đổi màu đỏ)"
+
+Q: "Phân quyền admin/user như thế nào?"
+A: "- Mỗi user có thuộc tính role ('user' hoặc 'admin')
+   - Decorator @admin_required kiểm tra current_user.is_admin()
+   - Nếu không phải admin, redirect về trang chủ với thông báo lỗi
+   - Navbar hiển thị khác nhau theo role"
+
+================================================================================
+                    KẾT THÚC HƯỚNG DẪN
+================================================================================

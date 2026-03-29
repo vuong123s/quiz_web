@@ -1,0 +1,552 @@
+# ================================================================================
+# BÁO CÁO TIỂU LUẬN
+# ĐỀ TÀI: XÂY DỰNG WEBSITE THI TRẮC NGHIỆM TRỰC TUYẾN BẰNG PYTHON FLASK VÀ MYSQL
+# ================================================================================
+
+# Lưu ý: Copy nội dung này sang Microsoft Word để định dạng
+
+================================================================================
+                                TRANG BÌA
+================================================================================
+
+                    TRƯỜNG ĐẠI HỌC [TÊN TRƯỜNG]
+                    KHOA [TÊN KHOA]
+                    ────────────────
+
+                    BÁO CÁO TIỂU LUẬN/ĐỒ ÁN
+                    MÔN: LẬP TRÌNH PYTHON
+
+                    ĐỀ TÀI:
+        XÂY DỰNG WEBSITE THI TRẮC NGHIỆM TRỰC TUYẾN
+               BẰNG PYTHON FLASK VÀ MYSQL
+
+
+    Giảng viên hướng dẫn: [Tên giảng viên]
+
+    Nhóm thực hiện:
+        1. [Họ tên] - MSSV: [...]
+        2. [Họ tên] - MSSV: [...]
+        3. [Họ tên] - MSSV: [...]
+
+
+                    [Thành phố], [Tháng]/[Năm]
+
+
+================================================================================
+                            LỜI MỞ ĐẦU
+================================================================================
+
+Trong thời đại công nghệ số hiện nay, việc ứng dụng công nghệ thông tin vào 
+giáo dục đã trở thành xu hướng tất yếu. Các hệ thống học tập và kiểm tra 
+trực tuyến ngày càng phổ biến, giúp tiết kiệm thời gian, công sức cho cả 
+người dạy và người học.
+
+Với mong muốn áp dụng những kiến thức đã học trong môn Lập trình Python, 
+nhóm chúng em đã quyết định thực hiện đề tài "Xây dựng Website Thi Trắc 
+Nghiệm Trực Tuyến bằng Python Flask và MySQL". Đây là một đề tài có tính 
+ứng dụng cao, phù hợp với xu hướng chuyển đổi số trong giáo dục.
+
+Trong quá trình thực hiện đề tài, nhóm chúng em đã vận dụng các kiến thức về:
+- Lập trình hướng đối tượng (OOP) trong Python
+- Framework Flask để xây dựng ứng dụng web
+- Thiết kế và quản lý cơ sở dữ liệu MySQL
+- HTML, CSS, Bootstrap để xây dựng giao diện người dùng
+
+Mặc dù đã cố gắng hết sức, nhưng do kiến thức còn hạn chế, báo cáo khó 
+tránh khỏi những thiếu sót. Nhóm chúng em rất mong nhận được sự góp ý 
+của thầy/cô để hoàn thiện hơn.
+
+Xin chân thành cảm ơn!
+
+
+================================================================================
+                            MỤC LỤC (GỢI Ý)
+================================================================================
+
+LỜI MỞ ĐẦU
+MỤC LỤC
+DANH MỤC HÌNH ẢNH
+DANH MỤC BẢNG BIỂU
+
+CHƯƠNG 1: GIỚI THIỆU ĐỀ TÀI
+    1.1. Lý do chọn đề tài
+    1.2. Mục tiêu đề tài
+    1.3. Phạm vi đề tài
+    1.4. Đối tượng sử dụng
+    1.5. Ý nghĩa thực tiễn
+    1.6. Công nghệ sử dụng
+
+CHƯƠNG 2: PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG
+    2.1. Phân tích yêu cầu
+        2.1.1. Yêu cầu chức năng
+        2.1.2. Yêu cầu phi chức năng
+    2.2. Sơ đồ use-case
+    2.3. Thiết kế cơ sở dữ liệu
+        2.3.1. Mô hình quan hệ
+        2.3.2. Thiết kế các bảng
+        2.3.3. Quan hệ giữa các bảng
+    2.4. Thiết kế OOP
+        2.4.1. Sơ đồ lớp
+        2.4.2. Mô tả các class
+    2.5. Thiết kế giao diện
+
+CHƯƠNG 3: XÂY DỰNG CHƯƠNG TRÌNH
+    3.1. Cài đặt môi trường
+    3.2. Cấu trúc project
+    3.3. Xây dựng Models
+    3.4. Xây dựng Routes
+    3.5. Xây dựng Templates
+    3.6. Xây dựng các chức năng chính
+
+CHƯƠNG 4: KẾT QUẢ THỰC NGHIỆM
+    4.1. Giao diện chương trình
+    4.2. Demo các chức năng
+    4.3. Đánh giá kết quả
+
+CHƯƠNG 5: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+    5.1. Kết quả đạt được
+    5.2. Hạn chế
+    5.3. Hướng phát triển
+
+TÀI LIỆU THAM KHẢO
+PHỤ LỤC
+
+
+================================================================================
+            CHƯƠNG 1: GIỚI THIỆU ĐỀ TÀI
+================================================================================
+
+1.1. Lý do chọn đề tài
+─────────────────────
+
+Trong bối cảnh chuyển đổi số mạnh mẽ, đặc biệt sau đại dịch COVID-19, việc 
+học tập và kiểm tra trực tuyến đã trở thành nhu cầu thiết yếu. Các hệ thống 
+thi trắc nghiệm trực tuyến mang lại nhiều lợi ích:
+
+- Tiết kiệm thời gian chấm bài cho giáo viên
+- Sinh viên có thể làm bài mọi lúc, mọi nơi
+- Kết quả được tính toán chính xác, nhanh chóng
+- Dễ dàng quản lý và thống kê kết quả học tập
+
+Đồng thời, đề tài này cho phép nhóm áp dụng toàn diện các kiến thức đã học:
+- Lập trình Python cơ bản và nâng cao
+- Lập trình hướng đối tượng (OOP)
+- Phát triển ứng dụng web với Flask
+- Thiết kế và quản lý cơ sở dữ liệu MySQL
+
+1.2. Mục tiêu đề tài
+────────────────────
+
+Mục tiêu chính:
+- Xây dựng hoàn chỉnh website thi trắc nghiệm trực tuyến
+- Áp dụng lập trình hướng đối tượng (OOP) trong thiết kế hệ thống
+- Sử dụng Flask framework và MySQL database
+- Tạo giao diện thân thiện với người dùng
+
+Mục tiêu cụ thể:
+- Xây dựng hệ thống đăng ký, đăng nhập, phân quyền
+- Xây dựng chức năng làm bài thi trắc nghiệm
+- Tự động chấm điểm và lưu kết quả
+- Xây dựng trang quản trị cho admin
+- Thiết kế database chuẩn hóa
+
+1.3. Phạm vi đề tài
+───────────────────
+
+Đề tài tập trung vào:
+- Website thi trắc nghiệm dạng 4 đáp án (A, B, C, D)
+- Hỗ trợ 2 vai trò: User (sinh viên) và Admin (giáo viên)
+- Chấm điểm tự động với công thức: (Số câu đúng / Tổng câu) × 10
+- Quản lý môn học, đề thi, câu hỏi
+- Lưu lịch sử làm bài
+
+Giới hạn:
+- Không hỗ trợ câu hỏi đa lựa chọn (nhiều đáp án đúng)
+- Không hỗ trợ câu hỏi tự luận
+- Không hỗ trợ upload hình ảnh trong câu hỏi (phiên bản cơ bản)
+
+1.4. Đối tượng sử dụng
+──────────────────────
+
+1) Sinh viên / Học sinh (User):
+   - Người cần luyện tập và kiểm tra kiến thức
+   - Làm bài thi trực tuyến
+   - Xem kết quả và lịch sử thi
+
+2) Giáo viên / Quản trị viên (Admin):
+   - Người quản lý hệ thống thi
+   - Tạo và quản lý đề thi, câu hỏi
+   - Theo dõi kết quả học tập của sinh viên
+
+1.5. Ý nghĩa thực tiễn
+──────────────────────
+
+- Hỗ trợ việc kiểm tra, đánh giá học tập hiệu quả
+- Tiết kiệm chi phí in ấn đề thi giấy
+- Cung cấp kết quả nhanh chóng, chính xác
+- Dễ dàng thống kê, phân tích kết quả học tập
+- Có thể mở rộng áp dụng cho nhiều môn học, tổ chức
+
+1.6. Công nghệ sử dụng
+──────────────────────
+
+Backend:
+- Python 3.8+: Ngôn ngữ lập trình chính
+- Flask 3.0: Web framework nhẹ, linh hoạt
+- Flask-SQLAlchemy: ORM cho database
+- Flask-Login: Quản lý xác thực người dùng
+- Flask-WTF: Xử lý form và bảo mật CSRF
+
+Database:
+- MySQL 8.0: Hệ quản trị CSDL quan hệ
+- PyMySQL: Driver kết nối Python-MySQL
+
+Frontend:
+- HTML5: Cấu trúc trang web
+- CSS3: Định dạng giao diện
+- Bootstrap 5: Framework CSS responsive
+- JavaScript: Xử lý phía client (countdown timer)
+- Jinja2: Template engine
+
+
+================================================================================
+            CHƯƠNG 2: PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG
+================================================================================
+
+2.1. Phân tích yêu cầu
+──────────────────────
+
+2.1.1. Yêu cầu chức năng
+
+A. Chức năng User (Sinh viên):
+
+| STT | Chức năng | Mô tả |
+|-----|-----------|-------|
+| 1 | Đăng ký | Tạo tài khoản mới với username, email, mật khẩu |
+| 2 | Đăng nhập | Xác thực bằng username và mật khẩu |
+| 3 | Đăng xuất | Kết thúc phiên làm việc |
+| 4 | Xem đề thi | Xem danh sách đề thi theo môn học |
+| 5 | Làm bài thi | Trả lời các câu hỏi trắc nghiệm |
+| 6 | Nộp bài | Gửi bài làm để chấm điểm |
+| 7 | Xem kết quả | Xem điểm và chi tiết bài làm |
+| 8 | Xem lịch sử | Xem các lần thi trước đó |
+
+B. Chức năng Admin (Giáo viên):
+
+| STT | Chức năng | Mô tả |
+|-----|-----------|-------|
+| 1 | Dashboard | Xem thống kê tổng quan |
+| 2 | Quản lý user | Thêm, sửa, xóa, khóa tài khoản |
+| 3 | Quản lý môn học | CRUD môn học/chủ đề |
+| 4 | Quản lý đề thi | Tạo, sửa, xóa, bật/tắt đề thi |
+| 5 | Quản lý câu hỏi | Thêm, sửa, xóa câu hỏi |
+| 6 | Xem kết quả | Xem bài làm chi tiết của user |
+| 7 | Thống kê | Xem điểm TB, tỷ lệ đạt theo môn |
+
+2.1.2. Yêu cầu phi chức năng
+
+- Hiệu năng: Phản hồi nhanh trong 3 giây
+- Bảo mật: Mã hóa mật khẩu, phân quyền truy cập
+- Giao diện: Responsive, dễ sử dụng
+- Khả năng mở rộng: Dễ dàng thêm chức năng mới
+
+
+2.2. Thiết kế cơ sở dữ liệu
+───────────────────────────
+
+2.2.1. Mô hình quan hệ (ERD)
+
+    ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+    │   users     │       │  subjects   │       │    exams    │
+    ├─────────────┤       ├─────────────┤       ├─────────────┤
+    │ PK: id      │       │ PK: id      │       │ PK: id      │
+    │ username    │       │ name        │       │ title       │
+    │ email       │       │ description │       │ FK: subject_id
+    │ password    │       └─────────────┘       │ duration    │
+    │ full_name   │              │              │ is_active   │
+    │ role        │              │              └─────────────┘
+    │ is_active   │              │                     │
+    └─────────────┘              │                     │
+          │                      ▼                     ▼
+          │              ┌─────────────┐       ┌─────────────┐
+          │              │  questions  │       │   results   │
+          │              ├─────────────┤       ├─────────────┤
+          │              │ PK: id      │       │ PK: id      │
+          │              │ FK: exam_id │       │ FK: user_id │
+          │              │ content     │       │ FK: exam_id │
+          │              │ option_a    │       │ score       │
+          │              │ option_b    │       │ correct_cnt │
+          │              │ option_c    │       │ started_at  │
+          │              │ option_d    │       │ finished_at │
+          │              │ correct_ans │       └─────────────┘
+          │              └─────────────┘              │
+          │                     │                     │
+          │                     ▼                     ▼
+          │              ┌──────────────┐
+          └──────────────│ user_answers │
+                         ├──────────────┤
+                         │ PK: id       │
+                         │ FK: result_id│
+                         │ FK: question_id
+                         │ selected_ans │
+                         │ is_correct   │
+                         └──────────────┘
+
+2.2.2. Chi tiết các bảng
+
+Bảng 1: users (Người dùng)
+| Cột | Kiểu dữ liệu | Mô tả |
+|-----|--------------|-------|
+| id | INT, PK, AUTO_INCREMENT | Mã người dùng |
+| username | VARCHAR(50), UNIQUE | Tên đăng nhập |
+| email | VARCHAR(100), UNIQUE | Email |
+| password_hash | VARCHAR(255) | Mật khẩu đã mã hóa |
+| full_name | VARCHAR(100) | Họ và tên |
+| role | VARCHAR(10) | Vai trò: 'user' hoặc 'admin' |
+| is_active | BOOLEAN | Trạng thái hoạt động |
+| created_at | DATETIME | Ngày tạo |
+
+Bảng 2: subjects (Môn học)
+| Cột | Kiểu dữ liệu | Mô tả |
+|-----|--------------|-------|
+| id | INT, PK, AUTO_INCREMENT | Mã môn học |
+| name | VARCHAR(100), UNIQUE | Tên môn học |
+| description | TEXT | Mô tả |
+| created_at | DATETIME | Ngày tạo |
+
+Bảng 3: exams (Đề thi)
+| Cột | Kiểu dữ liệu | Mô tả |
+|-----|--------------|-------|
+| id | INT, PK, AUTO_INCREMENT | Mã đề thi |
+| title | VARCHAR(200) | Tên đề thi |
+| description | TEXT | Mô tả |
+| subject_id | INT, FK | Mã môn học |
+| duration | INT | Thời gian làm bài (phút) |
+| total_questions | INT | Số câu hỏi |
+| is_active | BOOLEAN | Trạng thái |
+| created_at | DATETIME | Ngày tạo |
+
+Bảng 4: questions (Câu hỏi)
+| Cột | Kiểu dữ liệu | Mô tả |
+|-----|--------------|-------|
+| id | INT, PK, AUTO_INCREMENT | Mã câu hỏi |
+| exam_id | INT, FK | Mã đề thi |
+| content | TEXT | Nội dung câu hỏi |
+| option_a | VARCHAR(500) | Đáp án A |
+| option_b | VARCHAR(500) | Đáp án B |
+| option_c | VARCHAR(500) | Đáp án C |
+| option_d | VARCHAR(500) | Đáp án D |
+| correct_answer | CHAR(1) | Đáp án đúng (A/B/C/D) |
+| created_at | DATETIME | Ngày tạo |
+
+Bảng 5: results (Kết quả thi)
+| Cột | Kiểu dữ liệu | Mô tả |
+|-----|--------------|-------|
+| id | INT, PK, AUTO_INCREMENT | Mã kết quả |
+| user_id | INT, FK | Mã người dùng |
+| exam_id | INT, FK | Mã đề thi |
+| score | FLOAT | Điểm số (0-10) |
+| total_questions | INT | Tổng số câu |
+| correct_count | INT | Số câu đúng |
+| started_at | DATETIME | Thời gian bắt đầu |
+| finished_at | DATETIME | Thời gian kết thúc |
+
+Bảng 6: user_answers (Chi tiết trả lời)
+| Cột | Kiểu dữ liệu | Mô tả |
+|-----|--------------|-------|
+| id | INT, PK, AUTO_INCREMENT | Mã |
+| result_id | INT, FK | Mã kết quả |
+| question_id | INT, FK | Mã câu hỏi |
+| selected_answer | CHAR(1) | Đáp án đã chọn |
+| is_correct | BOOLEAN | Đúng/Sai |
+| created_at | DATETIME | Ngày tạo |
+
+
+2.3. Thiết kế OOP
+─────────────────
+
+2.3.1. Sơ đồ lớp (Class Diagram)
+
+                    ┌───────────────────┐
+                    │     db.Model      │  (Abstract)
+                    │    (SQLAlchemy)   │
+                    └─────────┬─────────┘
+                              │ kế thừa
+        ┌─────────┬───────────┼───────────┬─────────┬─────────┐
+        ▼         ▼           ▼           ▼         ▼         ▼
+    ┌───────┐ ┌───────┐ ┌─────────┐ ┌──────────┐ ┌──────┐ ┌──────────┐
+    │ User  │ │Subject│ │  Exam   │ │ Question │ │Result│ │UserAnswer│
+    └───────┘ └───────┘ └─────────┘ └──────────┘ └──────┘ └──────────┘
+
+2.3.2. Mô tả các class
+
+Class User:
+- Thuộc tính: id, username, email, password_hash, full_name, role, is_active
+- Phương thức: set_password(), check_password(), is_admin(), to_dict()
+- Quan hệ: 1 User có nhiều Result
+
+Class Subject:
+- Thuộc tính: id, name, description, created_at
+- Phương thức: get_exam_count(), to_dict()
+- Quan hệ: 1 Subject có nhiều Exam
+
+Class Exam:
+- Thuộc tính: id, title, description, subject_id, duration, total_questions, is_active
+- Phương thức: get_question_count(), get_questions_list(), to_dict()
+- Quan hệ: thuộc về 1 Subject, có nhiều Question, có nhiều Result
+
+Class Question:
+- Thuộc tính: id, exam_id, content, option_a/b/c/d, correct_answer
+- Phương thức: check_answer(), get_options(), to_dict()
+- Quan hệ: thuộc về 1 Exam, có nhiều UserAnswer
+
+Class Result:
+- Thuộc tính: id, user_id, exam_id, score, total_questions, correct_count, started_at, finished_at
+- Phương thức: calculate_score(), get_duration(), is_passed(), to_dict()
+- Quan hệ: thuộc về 1 User và 1 Exam, có nhiều UserAnswer
+
+Class UserAnswer:
+- Thuộc tính: id, result_id, question_id, selected_answer, is_correct
+- Phương thức: to_dict()
+- Quan hệ: thuộc về 1 Result và 1 Question
+
+2.3.3. Áp dụng 4 tính chất OOP
+
+1) ENCAPSULATION (Đóng gói):
+   - Mật khẩu được mã hóa qua phương thức set_password()
+   - Không truy cập trực tiếp password_hash từ bên ngoài
+   - Sử dụng check_password() để xác thực
+
+2) INHERITANCE (Kế thừa):
+   - Tất cả Models kế thừa từ db.Model của SQLAlchemy
+   - User kế thừa thêm từ UserMixin của Flask-Login
+   - Các class con thừa hưởng phương thức query, save...
+
+3) POLYMORPHISM (Đa hình):
+   - Phương thức to_dict() được định nghĩa lại ở mỗi class
+   - Mỗi class trả về dictionary phù hợp với dữ liệu của mình
+   - Phương thức __repr__() có cách thể hiện khác nhau
+
+4) ABSTRACTION (Trừu tượng):
+   - db.Model là abstract class cơ sở
+   - Ẩn đi chi tiết SQL query, connection
+   - Người dùng chỉ cần gọi các phương thức đơn giản
+
+
+================================================================================
+            CHƯƠNG 3: XÂY DỰNG CHƯƠNG TRÌNH
+================================================================================
+
+3.1. Cấu trúc Project
+─────────────────────
+
+quiz_web/
+├── app/
+│   ├── __init__.py      # Khởi tạo Flask app
+│   ├── models.py        # 6 class OOP
+│   ├── forms.py         # WTForms
+│   ├── routes.py        # Routes user
+│   ├── admin_routes.py  # Routes admin
+│   ├── auth_routes.py   # Xác thực
+│   ├── utils.py         # Tiện ích
+│   ├── static/          # CSS, JS
+│   └── templates/       # HTML templates
+├── config.py            # Cấu hình
+├── run.py               # Entry point
+├── seed.py              # Dữ liệu mẫu
+└── requirements.txt     # Thư viện
+
+3.2. Luồng xử lý làm bài thi
+────────────────────────────
+
+1. User đăng nhập → Flask-Login tạo session
+2. Chọn đề thi → GET /exam/<id>
+3. Bắt đầu làm → GET /exam/<id>/start
+   - Tạo Result mới với started_at = now()
+   - Redirect đến trang làm bài
+4. Làm bài → GET /exam/take/<result_id>
+   - Hiển thị tất cả câu hỏi
+   - JavaScript countdown timer
+5. Nộp bài → POST /exam/take/<result_id>
+   - Lưu từng câu trả lời vào user_answers
+   - So sánh với correct_answer
+   - Tính score = (correct_count / total) × 10
+   - Cập nhật Result
+6. Xem kết quả → GET /result/<result_id>
+
+
+================================================================================
+            CHƯƠNG 4: KẾT QUẢ THỰC NGHIỆM
+================================================================================
+
+4.1. Giao diện chương trình
+───────────────────────────
+
+(Chèn các hình ảnh chụp màn hình)
+
+Hình 4.1: Trang chủ website
+Hình 4.2: Trang đăng nhập
+Hình 4.3: Danh sách đề thi
+Hình 4.4: Giao diện làm bài thi
+Hình 4.5: Trang kết quả
+Hình 4.6: Trang lịch sử thi
+Hình 4.7: Dashboard Admin
+Hình 4.8: Quản lý câu hỏi
+
+4.2. Đánh giá kết quả
+─────────────────────
+
+| Tiêu chí | Kết quả |
+|----------|---------|
+| Chức năng User | Hoàn thành đầy đủ 8/8 chức năng |
+| Chức năng Admin | Hoàn thành đầy đủ 7/7 chức năng |
+| Tính OOP | Áp dụng đủ 4 tính chất |
+| Database | 6 bảng quan hệ chuẩn hóa |
+| Giao diện | Responsive, Bootstrap 5 |
+| Bảo mật | Mã hóa password, phân quyền |
+
+
+================================================================================
+            CHƯƠNG 5: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+================================================================================
+
+5.1. Kết quả đạt được
+─────────────────────
+
+- Hoàn thành website thi trắc nghiệm với đầy đủ chức năng
+- Áp dụng thành công OOP trong thiết kế
+- Xây dựng database MySQL chuẩn hóa
+- Giao diện thân thiện, dễ sử dụng
+- Code rõ ràng, có comment đầy đủ
+
+5.2. Hạn chế
+────────────
+
+- Chưa hỗ trợ câu hỏi có hình ảnh
+- Chưa có chức năng xuất báo cáo PDF
+- Chưa tối ưu cho số lượng user lớn
+
+5.3. Hướng phát triển
+─────────────────────
+
+- Thêm chức năng upload hình ảnh câu hỏi
+- Hỗ trợ câu hỏi đa lựa chọn
+- Thêm chức năng xuất báo cáo
+- Tích hợp email thông báo
+- Phát triển mobile app
+
+
+================================================================================
+                    TÀI LIỆU THAM KHẢO
+================================================================================
+
+[1] Flask Documentation, https://flask.palletsprojects.com/
+[2] Flask-SQLAlchemy Documentation, https://flask-sqlalchemy.palletsprojects.com/
+[3] Bootstrap 5 Documentation, https://getbootstrap.com/docs/5.0/
+[4] MySQL Documentation, https://dev.mysql.com/doc/
+[5] Python Documentation, https://docs.python.org/3/
+
+
+================================================================================
+                    KẾT THÚC BÁO CÁO
+================================================================================
